@@ -1,0 +1,26 @@
+<svg width="800" height="960" viewBox="0 0 800 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="960" rx="48" fill="#EAF3FF"/>
+  <rect x="32" y="32" width="736" height="896" rx="36" fill="url(#paint0_linear)"/>
+  <circle cx="602" cy="188" r="96" fill="#FFD86B"/>
+  <circle cx="642" cy="176" r="96" fill="#243E69"/>
+  <path d="M0 718C112 664 210 640 328 648C470 657 626 754 800 724V960H0V718Z" fill="#2E5A91"/>
+  <path d="M0 778C106 736 222 724 344 736C498 751 644 840 800 804V960H0V778Z" fill="#1F4068"/>
+  <circle cx="196" cy="280" r="6" fill="white"/>
+  <circle cx="254" cy="196" r="5" fill="white"/>
+  <circle cx="312" cy="250" r="6" fill="white"/>
+  <circle cx="388" cy="154" r="5" fill="white"/>
+  <circle cx="478" cy="228" r="6" fill="white"/>
+  <rect x="98" y="92" width="248" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.15"/>
+  <text x="118" y="122" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="700">MyTale</text>
+  <text x="98" y="236" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="60" font-weight="700">Moonlit</text>
+  <text x="98" y="306" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="60" font-weight="700">Bedtime</text>
+  <text x="98" y="360" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="24">A calm personalized night routine</text>
+  <path d="M184 616C184 560 229 515 285 515H492C548 515 593 560 593 616V716H184V616Z" fill="#FFFFFF" fill-opacity="0.15"/>
+  <path d="M324 716V596H446V716" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="118" y1="42" x2="676" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3C66A4"/>
+      <stop offset="1" stop-color="#112A4A"/>
+    </linearGradient>
+  </defs>
+</svg>

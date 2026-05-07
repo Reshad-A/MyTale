@@ -1,0 +1,22 @@
+<svg width="800" height="960" viewBox="0 0 800 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="960" rx="48" fill="#FFF4EA"/>
+  <rect x="32" y="32" width="736" height="896" rx="36" fill="url(#paint0_linear)"/>
+  <path d="M124 718C174 568 272 446 390 366C464 316 554 284 670 252" stroke="#FFD86B" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="662" cy="246" r="48" fill="#FFD86B"/>
+  <circle cx="662" cy="246" r="24" fill="#FFFFFF" fill-opacity="0.46"/>
+  <rect x="104" y="92" width="248" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.6"/>
+  <text x="124" y="122" fill="#1F4068" font-family="Arial, sans-serif" font-size="24" font-weight="700">MyTale</text>
+  <text x="104" y="230" fill="#1F4068" font-family="Arial, sans-serif" font-size="58" font-weight="700">Future</text>
+  <text x="104" y="298" fill="#1F4068" font-family="Arial, sans-serif" font-size="58" font-weight="700">Dreams</text>
+  <text x="104" y="352" fill="#22324A" font-family="Arial, sans-serif" font-size="24">A confidence story for bold imaginations</text>
+  <rect x="138" y="542" width="524" height="204" rx="34" fill="#FFFFFF" fill-opacity="0.58"/>
+  <rect x="180" y="586" width="138" height="118" rx="24" fill="#7EC9FF"/>
+  <rect x="338" y="548" width="138" height="156" rx="24" fill="#FFD86B"/>
+  <rect x="496" y="610" width="124" height="94" rx="24" fill="#F7B38A"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="92" y1="62" x2="718" y2="886" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FBFF"/>
+      <stop offset="1" stop-color="#FFE3D1"/>
+    </linearGradient>
+  </defs>
+</svg>
